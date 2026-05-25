@@ -1,5 +1,5 @@
 import type { TradeStats } from "../lib/api";
-import { TrendingUp, TrendingDown, Target, BarChart2, Award, AlertTriangle } from "lucide-react";
+import { TrendingUp, Target, BarChart2, Award, AlertTriangle } from "lucide-react";
 
 interface Props {
   stats: TradeStats;
